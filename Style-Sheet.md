@@ -383,7 +383,9 @@
     	   * @file name_of_file.cpp
     	   * A description which can be long and explain the complete
     	   * functionality of this module even with indented code examples.
-    	   * Class/Function however should not be documented here*/
+    	   * Class/Function however should not be documented here
+           * License
+           */
 ```
 ## 17 - Exception handling:
 The exception handling follows the same pattern already presented here for conditional if and else.  
