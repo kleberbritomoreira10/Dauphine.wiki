@@ -421,7 +421,7 @@ Update is based on what input was recieved, and the players velocity.
 */
 ```
 ## 19 - Comments for Data Declarations
-Use endline comments to annotate data declarations Endline comments are useful for annotating data declarations because they don’t have the same systemic problems as endline comments on code, provided that you have enough width. With 132 columns,you can usually write a meaningful comment beside each data declaration:
+Use endline comments to annotate data declarations Endline comments are useful for annotating data declarations because they don’t have the same systemic problems as endline comments on code, provided that you have enough width.
 
 :smiley: **Good example:** 
 
