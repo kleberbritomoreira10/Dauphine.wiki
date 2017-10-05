@@ -3,7 +3,7 @@
 
 **Backlog**
 
-* Declaration of variables Comments
+* Data Declaration Comments
 * Control Struct Comments
 
 ![](http://i65.tinypic.com/zwgqxw.png)
